@@ -14,9 +14,9 @@ I build research and decision systems that turn messy information into usable co
 
 | Project | Direction | Link |
 |---|---|---|
-| **Economic X-Ray Vision** | Dark-glass intelligence interface for reading economic pressure, market structure, and decision context. | [GitHub](https://github.com/EtherTabu/economic-x-ray-vision) |
+| **Economic X-Ray Vision** | Local-first constraint intelligence engine for bottlenecks, validation gaps, artifact needs, and intervention paths. | [GitHub](https://github.com/EtherTabu/economic-x-ray-vision) |
 | **TIDE LINE** | Marine and environmental intelligence system focused on conditions, species context, vessel activity, and field-aware decision support. | [GitHub](https://github.com/EtherTabu/tideline-intelligence) |
-| **YouTube Finance Index / YFI** | Private/local research system for creator and market narrative analysis, attribution, information flow, and signal formation. | Public link pending |
+| **YouTube Finance Index / YFI** | Research system for creator and market narrative analysis, attribution, information flow, and signal formation. | [GitHub](https://github.com/EtherTabu/yfi-phase3-engine) |
 
 ## Stack & Skills
 
