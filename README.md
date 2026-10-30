@@ -1,51 +1,83 @@
 <p align="center">
-  <img src="./assets/profile-banner.svg" alt="Rēx Numerōrum profile banner: intelligence systems, operational tooling, and constraint intelligence" width="100%">
+  <img src="./assets/profile-banner.svg" alt="Rēx Numerōrum: applied AI and engineering systems, with an abstract signal motif" width="100%">
 </p>
 
 # Rēx Numerōrum
 
-**Systems builder working from field operations, energy, and industrial experience into AI-native data products, constraint intelligence, and operational tooling.**
+**Applied AI | Autonomous Research | Intelligence Systems | Systems Engineering**
 
-I build research and decision systems that turn messy information into usable context: signal extraction, workflow automation, market and environmental intelligence, and tools that help people reason under constraint.
+I build research and operational systems that turn scattered information into evidence people can inspect and use. My work connects applied AI, financial research, infrastructure and automation, shaped by experience with real equipment, incomplete information and practical constraints.
+
+The aim is consistent: investigate a useful question, make the reasoning visible and give the next action a sound basis.
 
 > Information becomes intelligence when it improves decision quality.
 
-## Featured Systems
+## Featured projects
 
-| Project | Direction | Link |
-|---|---|---|
-| **Economic X-Ray Vision** | Local-first constraint intelligence engine for bottlenecks, validation gaps, artifact needs, and intervention paths. | [GitHub](https://github.com/EtherTabu/economic-x-ray-vision) |
-| **TIDE LINE** | Marine and environmental intelligence system focused on conditions, species context, vessel activity, and field-aware decision support. | [GitHub](https://github.com/EtherTabu/tideline-intelligence) |
-| **YouTube Finance Index / YFI** | Research system for creator and market narrative analysis, attribution, information flow, and signal formation. | [GitHub](https://github.com/EtherTabu/yfi-phase3-engine) |
+### 01 / Agentic Trade Machine
 
-## Stack & Skills
+**Building intelligence that earns its conclusions.**
 
-- **Systems:** AI-assisted research workflows, data products, operational dashboards, automation tooling, decision-support interfaces
-- **Data:** signal extraction, structured research, market/environmental datasets, pipeline design, validation habits
-- **Product:** technical writing, interface clarity, constraint mapping, workflow design, portfolio-safe documentation
-- **Tooling:** GitHub, Markdown, AI-assisted development, technical documentation, lightweight visual systems; project-specific implementation stacks should be verified in the linked repos.
+ATM investigates whether autonomous research systems can identify market opportunities, challenge assumptions and produce independently evaluated economic evidence. The private architecture emphasizes falsifiable hypotheses, research governance, deterministic evaluation and risk boundaries.
 
-## Current Focus
+**The public research core** provides event studies and episode summaries with strict input validation, explicit costs and reproducibility hashes. It is one limited component of ATM, with no provider, inference or execution connection. Repeatable financial profitability remains unproven.
 
-- Building serious AI/data products from real operational problems
-- Turning unstructured information into decision-grade research workflows
-- Designing constraint-aware tools for markets, field operations, and environmental intelligence
-- Keeping the work honest: clear claims, real links, reproducible structure, no inflated metrics
+[Explore the research core](https://github.com/EtherTabu/agentic-trade-research-core) · [Architecture and boundaries](https://github.com/EtherTabu/agentic-trade-research-core/blob/main/docs/ARCHITECTURE.md)
 
-## Operating Principles
+### 02 / FIELDNOTE
 
-- **Field reality first:** tools should survive contact with time pressure, ambiguity, and incomplete information.
-- **Readable intelligence:** analysis should be structured enough to act on, not just impressive to look at.
-- **No fake certainty:** strong systems expose assumptions, constraints, and missing data.
-- **Portfolio-safe by default:** claims, links, and project descriptions should be accurate before they are flashy.
+**Turning scattered information into actionable intelligence.**
 
-## Support
+FIELDNOTE helps an independent researcher investigate people and institutions, connect evidence, manage correspondence and coordinate action. Questions, source records, draft messages and next steps stay connected, while reviewed public updates remain separate from private notes.
 
-<p>
-  <a href="https://github.com/sponsors/EtherTabu">
-    <img src="https://img.shields.io/badge/support-profile%20work-76B900?style=flat-square&labelColor=0B0F14" alt="Support profile work badge">
-  </a>
-</p>
+**The public synthetic demonstration** uses invented records to show the workflow, strict data contracts and recoverable local revisions. Clean installation, seven automated checks and 11 browser/service observations are recorded. The private production installation is not distributed.
+
+[Explore FIELDNOTE](https://github.com/EtherTabu/fieldnote-intelligence) · [Architecture, setup and workflow](https://github.com/EtherTabu/fieldnote-intelligence#architecture)
+
+### 03 / ATLAS TORCS Racing
+
+An autonomous racing controller combining track telemetry, control design and measured qualification. Published evidence records an 84.388-second Corkscrew standing-start lap with zero damage, repeated timing qualification and a GUI reproduction. Source, offline checks and reproduction instructions accompany the result.
+
+[Explore ATLAS](https://github.com/EtherTabu/atlas-torcs-racing) · [Qualified run and video](https://github.com/EtherTabu/atlas-torcs-racing/releases/tag/atlas-rc1-final)
+
+### 04 / Economic X-Ray Vision
+
+A constraint intelligence project that organizes operational bottlenecks, evidence gaps and validation paths. Public TypeScript source and project documentation describe the implementation.
+
+[Explore Economic X-Ray Vision](https://github.com/EtherTabu/economic-x-ray-vision)
+
+### 05 / TideLine Intelligence
+
+A Python marine intelligence project bringing environmental observations, risk context and decisions in the field into one workflow. Its public repository documents the architecture.
+
+[Explore TideLine](https://github.com/EtherTabu/tideline-intelligence)
+
+### 06 / YouTube Finance Index
+
+A Python/SQLite research project that structures creator content into narratives, references and analytical records.
+
+[Explore YFI](https://github.com/EtherTabu/yfi-phase3-engine)
+
+The public repositories document these projects. Current deployments, pipeline health, dataset scale and predictive accuracy for Economic X-Ray Vision, TideLine and YFI have not been revalidated for this portfolio.
+
+## Engineering practice
+
+**Tools used in the inspected releases:** Python, JavaScript, Node.js, JSON Schema, HTML/CSS, Git and Markdown. Each repository documents its specific stack and dependencies.
+
+**Disciplines:** evidence modeling, validation, local data integrity, reproducible experiments, control systems, technical communication and privacy.
+
+## Selected engineering evidence
+
+- **ATLAS:** a qualified controller tied to telemetry, parameter identity and reproducible race evidence.
+- **FIELDNOTE:** a synthetic workflow exercising stale-write rejection, revision integrity and persistence across saves, reloads and service restarts.
+- **ATM research core:** conditional studies kept distinct from account backtests, paper records from live records, and software checks from evidence of an economic edge.
+
+## Working principles
+
+- Start with the operational question and its constraints.
+- State what would disprove a hypothesis and preserve contrary evidence.
+- Publish the procedure, assumptions and limits alongside the result.
+- Share the engineering while protecting the people, accounts and records behind it.
 
 ---
 
